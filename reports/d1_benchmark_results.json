@@ -1,0 +1,169 @@
+[
+  {
+    "model": "haru_jev_06b (trained)",
+    "dropped_modules": [],
+    "active_params_m": 646.1,
+    "vram_gb": 1.3,
+    "peak_vram_gb": 1.58,
+    "median_ms": 98.45,
+    "p95_ms": 102.32,
+    "suites": {
+      "boolq_noul": {
+        "n": 300,
+        "acc": 0.5933333333333334,
+        "ece": 0.17164636075496675,
+        "nll": 0.7951207396396391,
+        "eval_s": 3.06
+      },
+      "ag_news_choice": {
+        "n": 300,
+        "acc": 0.67,
+        "ece": 0.06468074530363081,
+        "nll": 0.830104836589283,
+        "eval_s": 2.12
+      },
+      "mmlu_choice": {
+        "n": 300,
+        "acc": 0.31,
+        "ece": 0.15836685379346216,
+        "nll": 1.561322027194568,
+        "eval_s": 2.93
+      },
+      "haru_unseen_text": {
+        "n": 300,
+        "acc": 0.6866666666666666,
+        "ece": 0.0488896151383718,
+        "nll": 0.8698055703296115,
+        "eval_s": 2.01
+      }
+    }
+  },
+  {
+    "model": "LiquidAI/d1-omni-600M",
+    "dropped_modules": [
+      "root.vision",
+      "root.audio"
+    ],
+    "active_params_m": 380.7,
+    "vram_gb": 0.71,
+    "peak_vram_gb": 1.1,
+    "median_ms": 15.65,
+    "p95_ms": 17.62,
+    "suites": {
+      "boolq_noul": {
+        "n": 300,
+        "acc": 0.74,
+        "ece": 0.12913174971627692,
+        "nll": 0.6043592479589355,
+        "eval_s": 0.93
+      },
+      "ag_news_choice": {
+        "n": 300,
+        "acc": 0.85,
+        "ece": 0.042942400298449916,
+        "nll": 0.4012249795062962,
+        "eval_s": 0.6
+      },
+      "mmlu_choice": {
+        "n": 300,
+        "acc": 0.4166666666666667,
+        "ece": 0.1940047422505956,
+        "nll": 1.530295059421041,
+        "eval_s": 0.92
+      },
+      "haru_unseen_text": {
+        "n": 300,
+        "acc": 0.7566666666666667,
+        "ece": 0.11188775624083405,
+        "nll": 0.6786223079117114,
+        "eval_s": 0.51
+      }
+    }
+  },
+  {
+    "model": "LiquidAI/d1-2B",
+    "dropped_modules": [
+      "model.vision_tower",
+      "model.multi_modal_projector"
+    ],
+    "active_params_m": 1728.8,
+    "vram_gb": 3.22,
+    "peak_vram_gb": 3.83,
+    "median_ms": 27.37,
+    "p95_ms": 29.61,
+    "suites": {
+      "boolq_noul": {
+        "n": 300,
+        "acc": 0.87,
+        "ece": 0.0372558150583467,
+        "nll": 0.30777389561826224,
+        "eval_s": 2.71
+      },
+      "ag_news_choice": {
+        "n": 300,
+        "acc": 0.9033333333333333,
+        "ece": 0.014571794613945553,
+        "nll": 0.32048921280011655,
+        "eval_s": 1.54
+      },
+      "mmlu_choice": {
+        "n": 300,
+        "acc": 0.6166666666666667,
+        "ece": 0.07950315428689371,
+        "nll": 0.8967430338352685,
+        "eval_s": 2.93
+      },
+      "haru_unseen_text": {
+        "n": 300,
+        "acc": 0.91,
+        "ece": 0.059600100460035305,
+        "nll": 0.2721996759988377,
+        "eval_s": 1.1
+      }
+    }
+  },
+  {
+    "model": "LiquidAI/d1-Omni-2B",
+    "dropped_modules": [
+      "model.vision_tower",
+      "model.multi_modal_projector",
+      "model.audio_encoder",
+      "model.audio_projector"
+    ],
+    "active_params_m": 1862.3,
+    "vram_gb": 3.47,
+    "peak_vram_gb": 4.09,
+    "median_ms": 27.3,
+    "p95_ms": 31.09,
+    "suites": {
+      "boolq_noul": {
+        "n": 300,
+        "acc": 0.8633333333333333,
+        "ece": 0.08184470212006234,
+        "nll": 0.3389236109031631,
+        "eval_s": 2.73
+      },
+      "ag_news_choice": {
+        "n": 300,
+        "acc": 0.8966666666666666,
+        "ece": 0.05335632580815311,
+        "nll": 0.31853246247745715,
+        "eval_s": 1.56
+      },
+      "mmlu_choice": {
+        "n": 300,
+        "acc": 0.6333333333333333,
+        "ece": 0.03953930534668888,
+        "nll": 0.8927012974503615,
+        "eval_s": 2.95
+      },
+      "haru_unseen_text": {
+        "n": 300,
+        "acc": 0.89,
+        "ece": 0.07380947668733034,
+        "nll": 0.29420819299234213,
+        "eval_s": 1.12
+      }
+    }
+  }
+]

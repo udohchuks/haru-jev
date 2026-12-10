@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Secrets & local config
+.env
+.env.*
+
+# Large artifacts & training outputs
+checkpoints/
+data/
+*.pt
+*.pth
+*.safetensors
+*.bin
+*.wav
+*.mp4
+*.tmp
+metrics.jsonl

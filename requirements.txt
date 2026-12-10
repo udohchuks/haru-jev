@@ -1,0 +1,16 @@
+# Install Haru-4B from https://github.com/higurashi-ai/Haru:
+#   git clone --depth 1 https://github.com/higurashi-ai/Haru
+#   pip install -e ./Haru/haru
+torch>=2.4.0
+transformers>=4.51.0
+peft>=0.14.0
+accelerate>=1.0.0
+datasets>=3.0.0
+huggingface_hub>=0.28.0
+numpy
+scipy
+soundfile>=0.12.1
+einops
+tensorboard
+pytest
+modal
